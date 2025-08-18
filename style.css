@@ -1,0 +1,1144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+
+
+/*header css*/
+#home{
+background-color:black;
+height: 100vh;
+}
+
+body{
+    background-color: black;
+}
+/*faramawy*/
+
+/* نخلي النافبار ثابتة فوق */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  
+}
+
+
+.bg-body-tertiary {
+  background-color: black !important;
+}
+
+
+.navbar .navbar-brand {
+  color:white !important;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-left: 65px;
+}
+
+
+.navbar .nav-link {
+  color: white !important;
+  font-size: 17px;
+  transition: color 0.3s ease;
+  margin-right: 10px;
+}
+
+.navbar .nav-link:hover {
+  color: black !important;
+  border: 2px solid white;
+  border-radius: 15px;
+  font-size: 17px;
+  background-color:brown;
+}
+.collapse {
+    width: 65%;
+    justify-content: flex-end;
+    margin-right: 100px;
+}
+
+.nav-link active{
+
+    border: 2px solid white;
+}
+
+
+.navbar .nav-link.active {
+  border: 2px solid white;   
+  border-radius: 5px;        
+  padding: 5px 10px;         
+}
+.text{
+    background-color:rgba(0, 0, 0, 0.489) ;
+}
+
+.text{
+    position: relative;
+    margin: auto;
+    margin-top: 60px;
+    background-color:rgba(26, 26, 26, 1);
+    height: 80vh;
+    width: 70%;
+    
+    border-radius: 20px;
+}
+.first-text{
+    text-align: center;
+}
+
+#first-span,#second-span{
+    color: white;
+    display: inline-block;
+    
+}
+
+#second-span{
+    margin-left: 350px;
+    margin-top: 65px;
+}
+.main-text{
+    color: white;
+    width: 80%;
+}
+
+.main-text h1{
+    font-size: 85px;
+    margin: 35px;
+}
+.main-text p{
+    margin: 30px;
+}
+.main-text a{
+    background: linear-gradient(90deg, #0066ff, #141a7b);
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 25px;
+}
+
+.main-text a:hover {
+    background: linear-gradient(90deg, red, darkred);
+    color: black;
+    transition: 1s all ease;
+}
+
+
+.text::after {
+    content: "";
+    display: block; 
+    width: 325px;  
+    height: 320px;  
+    background-image: url('imgs/B1.png');
+    background-size: contain; 
+    background-repeat: no-repeat;
+    position: absolute; 
+    top: 180px;   
+    left: 550px;
+}
+.logos{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+
+
+
+
+#about{
+    height: 100vh;
+
+}
+
+
+
+   
+
+
+    #about .first-child{
+
+     background-color: #0147FF;
+    height: 450px;
+    width: 450px;
+    border-radius: 15px;
+    margin: 20px;
+    color: white;
+    padding: 20px;
+    }
+   
+  .first-child p {
+    margin: 25px;
+    margin-bottom: 150px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.first-child span {
+  
+    background-color: white;
+    color: #0066ff;
+    font-size: 25px;  
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    display: inline-flex;   
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px; 
+    margin-top: 15px;   
+}
+
+ .avatar-group {
+      display: flex;
+      margin-top: 50px;
+    }
+
+    .avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 3px solid white; 
+      object-fit: cover;
+      margin-left: -20px; 
+    }
+
+    .avatar:first-child {
+      margin-left: 0; 
+    }
+
+
+
+.avatar-group a{
+
+        background-color: #0147FF;
+        color: white;
+        border: 2px solid white;
+        text-decoration: none;
+        margin-left: 55px;
+        border-radius: 20px;
+        padding: 7px;
+} 
+
+#d2{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container{
+    display: flex;
+}
+
+#about{
+
+margin-top: 100px;
+
+
+}
+.second-child{
+    margin-top: 20px;
+}
+#about .one{
+        background-color: #0147FF;
+        color: white;
+        border-radius: 15px;
+        height: 40%;
+        width: 100%;
+        padding: 15px;
+        margin-top: 20px;
+}
+.one h2{
+    margin: 10px;
+}
+
+#about .two{
+    background-color: white;
+    color: black;
+    padding: 15px;
+    margin-top: 15px;
+    height: 40%;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+#about .two h2{
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+/*ziad mohamed*/
+
+#agenda{
+    height: 140vh;
+
+}
+
+#agenda .title{
+    display: flex;
+    color: white;
+    justify-content: space-around;
+}
+
+#agenda .container{
+width: 70%;
+height: 90%;
+background-color:rgba(26, 26, 26, 1);
+margin-top: 45px;
+border-radius: 25px;
+
+
+}
+
+
+#agenda .one{
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+
+.last img{
+    width: 220px;
+   
+}
+.last a{
+       display: inline-block;
+        background-color: #0147FF;
+         color: white;
+         border-radius: 25px;
+         text-decoration: none;
+       text-align: center;
+        width: 320px;
+        padding: 10px;
+        margin-left: 350px;
+
+}
+
+
+.last a:hover{
+    background-color: white;
+    color: #0066ff;
+    border: 2px solid white;
+    transition: all 1s ease-in;
+}
+
+
+
+
+
+
+
+/*italia*/
+
+#speakers{
+    
+    min-height: 120vh;
+    height: auto !important;   /* تتأكد إنه هو اللي ينفذ */
+
+
+}
+#speakers .speak-1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 250px;
+}
+#speakers .speak-1 h2{
+    font-size: 55px;
+}
+
+.parent-speak{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+   margin-top: 120px;
+   margin-bottom: 50px;
+}
+.parent-speak div{
+    width: 18%;
+    height: 390px;
+    color: black;
+    border-radius: 20px;
+    margin: 20px;
+    background-color:#DEDEE0;
+    padding: 25px;
+   
+}
+.sp1 p{
+    color: black;
+    margin-top: 280px;
+   
+}
+.sp2 {
+   background-size: cover;
+}
+
+.parent-speak div{
+      filter: grayscale(100%);
+}
+
+
+#speakers a{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 15px;
+    margin: 160px;
+        
+}
+
+#speakers a:hover{
+    background-color: #0066ff;
+    color: white;
+    transition: 1s all ease-in-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*el kurdy*/
+
+
+#attend{
+    height: 100vh;
+}
+
+.attend-one{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+    
+}
+.attend-one h2{
+    font-size: 65px;
+}
+.attend-one p{
+    width: 20%;
+}
+
+.attend-two{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+.attend-two .child-one,.child-two,.child-three,.child-four{
+    background-color:rgba(26, 26, 26, 1);
+    width:40% ;
+    height: 250px;
+    margin: 25px;
+    border-radius: 25px;
+
+}
+.child-one {
+    padding: 35px;
+    overflow: hidden;
+    
+}
+.child-one h4{
+    margin-bottom: 25px;
+}
+
+
+.child-one .num{
+    font-size: 150px;
+    color: #0066ff;
+    font-weight: 700;
+}
+.internal-text{
+    display: flex;
+}
+.internal-text .paragraph{
+    width: 35%;
+    margin: 20px;
+}
+
+
+
+
+
+
+
+/*el kurdy*/
+
+
+
+#past-attends{
+    height:100vh;
+    margin-top: 300px;
+}
+
+#past-attends h2{
+    text-align: center;
+    width: 100%;
+    font-size: 35px;
+    margin-bottom: 60px;
+}
+
+
+  .slider {
+      position: relative;
+      width: 400px;
+      height: 250px;
+     
+    }
+
+    .card {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 400px;
+      border-radius: 20px;
+      padding: 20px;
+      box-sizing: border-box;
+      display: none; /* نخفي الكروت كلها */
+      background: #222;
+      transition: 1s ease;
+      color: white;
+    }
+
+    .card.active {
+      display: block; /* نظهر الكارت النشط بس */
+    }
+
+    .card.blue {
+      background: #0066ff;
+    }
+
+    .arrows {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      margin-top: 190px;
+      gap: 15px;
+    }
+
+    .arrow {
+      background: white;
+      color: black;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 20px;
+      user-select: none;
+      transition: 0.3s;
+    }
+    
+.card p{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    
+
+}
+
+
+ .arrow:hover {
+      background: #0066ff;
+      color: white;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*abdallah sa3d*/
+
+#register{
+    height: 100vh;
+    margin-top: 120px;
+}    
+
+.register-head{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+
+}
+.register-head p,h2{
+    width: 20%;
+}
+
+.register-head h2{
+    font-size: 4rem;
+}
+
+
+.register-text{
+    width: 70%;
+    background-color: #222;
+    margin: auto;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+
+
+
+
+.register-text2{
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.register-text2 .text4{
+   
+    font-size: 100px;
+    font-weight: 700;
+    margin-top: 90px;
+}
+
+.register-text .text3{
+    display: inline-block;
+    position: relative;
+    top: 100px;
+    margin-left: 75px;
+}
+
+
+
+
+
+
+
+
+
+
+/*abdallah sa3d*/
+
+
+
+#tickets{
+    height: 100vh;
+}
+
+#tickets h3{
+    margin-top: 150px;
+    margin-left: 130px;
+    
+}
+
+
+.tickets-parent{
+    width: 100%;
+    display: flex;
+    
+    margin-left: 150px;
+   
+}
+
+
+#tickets div{
+    margin:20px 50px;
+    width: 100%;
+    border-radius: 20px;
+    
+}
+#tickets .tickets-child{
+    background-color: #0066ff;
+   
+}
+#tickets h6,p{
+    margin: 15px;
+    margin-top: 25px;
+}
+
+#tickets span{
+    display: inline-block;
+    margin: 40px;
+}
+
+#tickets .tickets-child-2{
+    background-color:black;
+    border: 2px solid white;
+}
+#tickets span{
+    font-size: 40px;
+    font-weight: 700;
+}
+#tickets .tickets-child-2 a{
+    text-decoration: none;
+    background-color:#0147FF;
+    color: white;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 6px;
+    display: inline-block;
+    margin: 10px;
+    margin-left:55px ;
+        width: 50%;
+    text-align: center;
+
+}
+#tickets .tickets-child a{
+
+    background-color: white;
+    color: black;
+    border-radius: 15px;
+    padding: 6px;
+    border: 2px solid white;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+    margin-left:55px ;
+    width: 50%;
+    text-align: center;
+
+}
+
+
+#tickets a:hover{
+    background-color: brown;
+    transition: 1s ease-in-out all;
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*nadeen*/
+
+#venue{
+
+    height: 230vh;
+}
+
+
+.venue-child-1 h2{
+    width: 40%;
+    
+    font-size: 35px;
+}
+
+
+.venue-child-1 p{
+    width: 50%;
+}
+
+.venue-child-1-2 p{
+    width: 20%;
+   
+}
+
+
+
+
+
+
+
+
+    .contact-card {
+        margin-top: 45px;
+      background: #e5e5e5;
+      border-radius: 20px;
+      padding: 30px;
+      width: 420px;
+      height: 550px;
+      box-sizing: border-box;
+    }
+
+    .contact-card h2 {
+        width: 100%;
+      margin: 0px;
+      font-size: 20px;
+      color: black;
+      font-weight: bold;
+      
+    }
+
+    .contact-card p {
+      margin: 20px 0 20px;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    .contact-card input,
+    .contact-card textarea {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #aaa;
+      margin-bottom: 20px;
+      padding: 10px 0;
+      font-size: 14px;
+      background: transparent;
+      outline: none;
+      color: #333;
+    }
+
+    .contact-card textarea {
+      resize: none;
+      height: 60px;
+    }
+
+    .contact-card button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #0066ff, #0044cc);
+      border: none;
+      border-radius: 30px;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-card button:hover {
+      background: linear-gradient(90deg, #0044cc, #002288);
+    }
+
+
+    .map {
+      
+      border-radius: 20px;
+     margin: auto;
+     width: 70%;
+     height: 450px;
+     background-color: black;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+
+
+
+
+
+
+
+
+    /*nadden*/
+
+    footer{
+        height: 60vh;
+        margin-top: 100px;
+    }
+    
+
+     .footer {
+      display: flex;
+      width: 900px;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: auto;
+    }
+
+    /* Left Section */
+    .footer-left {
+      flex: 1;
+      background: #e5e5e5;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .footer-left h2 {
+      font-size: 20px;
+      color: black;
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 60px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: black;
+      cursor: pointer;
+    }
+
+    .footer-left p {
+      font-size: 12px;
+      color: #333;
+      margin-top: 30px;
+    }
+
+    /* Right Section */
+    .footer-right {
+      flex: 1;
+      background: #0066ff;
+      padding: 40px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .footer-right h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .footer-right p {
+      font-size: 14px;
+      margin: 10px 0 20px;
+    }
+
+    .footer-right input {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid white;
+      background: transparent;
+      padding: 8px 0;
+      margin-bottom: 20px;
+      color: white;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .footer-right button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-right button:hover {
+      background: #e5e5e5;
+    }
+
+    .social {
+      margin-top: 30px;
+    }
+
+    .social h4 {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: black;
+    }
+
+
+
+
+
+    
+
+/*Faramawy*/
+    /*responsive*/
+
+   @media (max-width: 2560px) {
+
+#agenda .title{
+    display: flex;
+    color: white;
+    justify-content: center;
+}
+
+
+
+
+
+#speakers a:hover{
+    background-color: #0066ff;
+    color: white;
+    transition: 1s all ease-in-out;
+}
+        
+    }
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+
+#home{
+      height: 150vh;
+     }
+
+
+#home .text{
+  height: 50%;
+  margin-bottom:15px ;
+}
+
+#first-span{
+margin-top: 105px;
+    margin-left: -150px;
+}
+
+#second-span{
+
+position: relative;
+bottom: 120px;
+
+}
+
+
+
+.logos{
+  margin-left: 150px;
+}
+.logos img{
+  margin: 10px;
+}
+
+
+#about{
+  margin-top: 320px;
+}
+
+#about .container{
+  height: 600px;
+}
+
+
+#about .first-child {
+  height: 500px;
+}
+
+
+
+#agenda{
+
+  height: 200vh;
+  
+}
+
+#agenda .container{
+width: 90%;
+margin-left: 150px;
+}
+
+
+
+
+#speakers .parent-speak{
+  width: 100%;
+}
+
+#speakers .parent-speak .sp1,#speakers .parent-speak .sp2{
+  width: 30%;
+}
+
+
+#attend{
+ margin-bottom: 150px;
+height: 300vh;
+width: 100%;
+
+}
+
+.attend-two {
+  width: 600px;
+  
+}
+#attend .attend-two .child-one{
+height: 350px;
+  width: 400px;
+}
+
+#venue{
+height: 150vh;
+width: 1000px;
+}
+#venue .container .parent{
+  height: 2000px;
+  width: 800px;
+}
+
+footer{
+  height: 100vh;
+  margin-top: 1200px;
+  margin-left: 300px;
+}
+
+.contact-card{
+
+  margin-top: 300px;
+  margin-left: 250px;
+}
+
+.map{
+ margin-top: 150px;
+ margin-left: 250px;
+}
+     }
